@@ -15,9 +15,9 @@
 ### Week 4 (March 27 - April 02, 2017)
 - Created an example file for Evaluating the Less than Best Effort TCPs
 - Used Wireless-Point-to-Point-Dumbbell Helper for creating the example.
-- The example has 3 Flows and all the flows. Calculated throughput with all Ledbat and all LP flows.
+- Calculated throughput with all Ledbat and all LP flows.(3 Flows).
 
 ### Week 5 (April 03 - 09, 2017)
-- Calculated individual throughput of each flow with each flow having different TCPS and plotted corresponding graphs.
+- Calculated individual throughput of each flow, with each flow having different TCPS and plotted corresponding graphs.
 - Changed Error rate model and observed the results.(NIST Error Rate model and Yans Error Rate Model are used)
 - Changed Rate Adaptation Algorithm and observed the results. 
