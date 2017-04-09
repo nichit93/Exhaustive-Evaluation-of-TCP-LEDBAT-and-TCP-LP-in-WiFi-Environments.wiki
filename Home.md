@@ -6,4 +6,4 @@
 
 ### Week 2 (March 13 - 19, 2017)
 - Read a Document titled Less-than-Best Effort Service for Community Wireless Networks: Challenges at Three Layers.
-- To have an idea of which topology to be used and to know the parameters that are to be considered for evaluating TCPs in wireless scenarios read the following IETF draft Common TCP Evaluation Suite.  
+- To have an idea of which topology to be used and to know the parameters that are to be considered for evaluating TCPs in wireless scenarios, read the following IETF draft, Common TCP Evaluation Suite (https://tools.ietf.org/html/draft-irtf-iccrg-tcpeval-01#section-4.4.5).
